@@ -9,18 +9,18 @@ const path = require('path');
 
 // VLESS UUID,支持填写多个UUID.不够的话可以再往下添加，如果感觉多的话，可以整行删除
 const UUIDS = [
-    '填写UUID',  
-    '填写UUID',  
-    '填写UUID', 
-    '填写UUID',
-    '填写UUID',
+    'c82dc464-aace-43fd-9ad0-17f5cc638b41',  
+    '0a4884f5-b673-45dc-a8fc-84c36b28473a',  
+    '0459e3b0-c38e-4aef-b90f-5064b2b488d3', 
+    '2e5c2fb2-21af-42e4-a9fc-72ccbfc4725e',
+    'af462426-954e-4d82-a540-14c57ae2d4bf',
 ];
 
 // 订阅地址后缀（这里需要修改一下，可以随便输入一些字母或数字）
-const SUB_PATH = '输入一个订阅地址后缀';
+const SUB_PATH = 'wsdcfghza';
 
 // XHTTP 路径（这里需要修改一下，可以随便输入一些字母或数字）
-const XPATH = '输入一个节点路径';
+const XPATH = 'yubvcfdsx';
 
 
 
